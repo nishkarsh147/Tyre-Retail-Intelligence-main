@@ -42,7 +42,7 @@ The main objectives of this project are to:
 
 # 📊 Dataset
 
-* [About Dataset](https://github.com/ShamKedar/Tyre-Retail-Intelligence/blob/main/data/About%20Dataset)
+* [About Dataset](https://github.com/nishkarsh147/Tyre-Retail-Intelligence-main/blob/main/data/About%20Dataset.md)
 * Original Dataset is available on kaggle [Tyre Retail Sales & Inventory Dataset (2024–2026)](https://www.kaggle.com/datasets/samauto/tyre-retail-sales-and-inventory-dataset-20242026?select=DS+Data+Set+-+Current+Stock.csv)
 
 ---
@@ -54,7 +54,7 @@ The main objectives of this project are to:
 | **MySQL**    | Data querying, transformation and business analysis                    |
 | **SQL**      | Aggregation, joins, CTEs, window functions and analytical calculations |
 | **Power BI** | Interactive dashboards and data visualization                          |
-| **DAX**      | Dynamic business measures and KPIs                                     |
+| **DAX**      | Dynamic business measures and KPIs                                       |
 | **GitHub**   | Project documentation and version control                              |
 | **Python**   | Data cleaning and structural analysis.                                 |
 | **Notion**   | Project task management and planning.                                  |
@@ -67,7 +67,7 @@ The Power BI report is divided into four pages.
 
 ## Page 1 — Executive Overview
 
-![Page 1](https://github.com/ShamKedar/Tyre-Retail-Intelligence/blob/main/dashboards/screenshots%20of%20dashboard/Page_1.png)
+![Page 1](https://github.com/nishkarsh147/Tyre-Retail-Intelligence-main/blob/main/dashboards/screenshots%20of%20dashboard/Page_1.png)
 
 ### Purpose
 
@@ -77,7 +77,7 @@ Provides management with a high-level overview of overall retail performance.
 
 # Page 2 — Sales & Product Performance
 
-![Page 2](https://github.com/ShamKedar/Tyre-Retail-Intelligence/blob/main/dashboards/screenshots%20of%20dashboard/Page_2.png)
+![Page 2](https://github.com/nishkarsh147/Tyre-Retail-Intelligence-main/blob/main/dashboards/screenshots%20of%20dashboard/Page_2.png)
 
 ### Purpose
 
@@ -87,7 +87,7 @@ Identifies the products, brands, and pricing segments driving sales performance.
 
 # Page 3 — Inventory Analysis
 
-![Page 3](https://github.com/ShamKedar/Tyre-Retail-Intelligence/blob/main/dashboards/screenshots%20of%20dashboard/Page_3.png)
+![Page 3](https://github.com/nishkarsh147/Tyre-Retail-Intelligence-main/blob/main/dashboards/screenshots%20of%20dashboard/Page_3.png)
 
 ### Purpose
 
@@ -97,7 +97,7 @@ Identifies products where inventory levels may not align with demand.
 
 # Page 4 — Supplier & Inventory Risk
 
-![Page 4](https://github.com/ShamKedar/Tyre-Retail-Intelligence/blob/main/dashboards/screenshots%20of%20dashboard/Page_4.png)
+![Page 4](https://github.com/nishkarsh147/Tyre-Retail-Intelligence-main/blob/main/dashboards/screenshots%20of%20dashboard/Page_4.png)
 
 ### Purpose
 
@@ -186,7 +186,7 @@ The goal is to demonstrate how retail transaction, inventory, and supplier data 
 
 ## 👤 Author
 
-**Sham Kedar**
+**Nishkarsh Hallikhede**
 
 **Data Analyst**
 
